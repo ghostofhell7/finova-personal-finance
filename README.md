@@ -1,1 +1,0 @@
-# finova-personal-finance
